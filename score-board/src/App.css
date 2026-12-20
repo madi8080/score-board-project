@@ -1,0 +1,115 @@
+:root {
+  --padding-sm: 8px;
+  --padding-lg: 16px;
+}
+
+
+
+
+main {
+  
+  color: rgb(249, 248, 245);
+}
+
+.board {
+  position: relative;
+}
+
+.board::before {
+  content: "";
+  position: absolute;
+  top: 22px;
+  left: 10px;
+  right: 0;
+  bottom: 0;
+  border-radius: 26px;
+  background: linear-gradient(
+    90deg,
+    rgba(0 ,213 ,255, 0.28),
+    rgba(128, 74, 255, 0.14) 50%,
+    rgba(255, 52, 123, 0.28)
+  );
+  filter: blur(30px);
+  z-index: -1;
+  
+
+
+ 
+}
+.header {
+  padding: var(--padding-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.actions button {
+  padding: 10px;
+  border: 1px solid rgb(255,255,255);
+  border-radius: 5px;
+  color: white;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.header .actions {
+  border: 1px solid pink;
+  border: green;
+  display: flex;
+  gap: 10px;
+}
+
+.actions button:hover {
+    background-color: rgba(60, 192, 80, 0.4);
+  cursor: pointer;
+}
+
+ 
+.header h1 {
+  font-size:  90px;;
+  padding: var(--padding-sm);
+  font-family: "Bitcount Grid Double" ;
+}
+
+.scores {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: var(--padding-lg);
+}
+
+.score-card {
+  position: relative;
+  border: 1px solid;
+  border-radius: 20px;
+  padding: 15px;
+  border-color: rgb(110, 164, 211);
+  border-right: none;
+  border-left: none;
+  background: rgba(225, 225, 225, 0.02);
+}
+  
+.score-card .player-name {
+    position: absolute;
+    font-family: "Bitcount Grid Double";
+    top: 10px;
+    left: 10px;
+    
+  }
+
+.score-card  .panel {
+    display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: var(--padding-lg);
+
+  }
+
+
+  .score-card .panel .player-score {
+      flex-grow: 1;
+      text-align: center;
+      font-family: "Bitcount Grid Double";
+      font-size: 200%;
+    }
+   
+   
